@@ -1,0 +1,6 @@
+@BackPichangeo_HostAddress = http://localhost:5160
+
+GET {{BackPichangeo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
